@@ -65,6 +65,7 @@ This section reflects my learning progress, not a professional certification or 
 - [HTML and web development](HTML_Programming/README.md) — website source and project notes
 - [Cybersecurity write-ups](writeups/README.md) — beginner lab notes and defensive takeaways
 - [Career portfolio](Career_Portfolio/README.md) — a structure for project case studies
+- [GhostMind portfolio documents](Career_Portfolio/Documents/README.md) — HTB learning record, study summaries, lab report template, and software/AI roadmap
 - [C++](Cpp_Programming/README.md) · [iOS](iOS_Programming/README.md) · [Blender](Blender_Projects/README.md) · [Reverse engineering](Reverse_Engineering/README.md) — organised spaces for future work
 
 ## Skills I'm developing
