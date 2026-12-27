@@ -11,6 +11,7 @@ I'm learning by building small projects, documenting what I discover, and improv
 </p>
 
 - **Portfolio:** [ghostmind.dev](https://ghostmind.dev/)
+- **Public cybersecurity portfolio:** [GhostMind Cybersecurity Workspace](https://ghostmind-cyber-workspace.flashydawn256.chatgpt.site/)
 - **GitHub projects:** [Browse repositories](https://github.com/xLennysup13x?tab=repositories)
 
 ## Featured work
