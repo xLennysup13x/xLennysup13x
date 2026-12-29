@@ -38,27 +38,28 @@ I'm learning by building small projects, documenting what I discover, and improv
 ├─ mode       : building
 ├─ focus      : cybersecurity · software · AI
 ├─ stack      : Python · HTML · CSS · JavaScript
-└─ next       : finish HTB Metasploit module
+└─ next       : continue Windows command-line & security foundations
 ```
 
 ## Cybersecurity learning — Hack The Box Academy
 
-I'm building practical cybersecurity skills through **Hack The Box Academy** under the username **`xsystem32x`**.
+I am building practical cybersecurity skills through **Hack The Box Academy**. The following dated snapshot was checked against the signed-in Academy library on **29 December 2026**.
 
 <p align="left">
-  <a href="https://academy.hackthebox.com/"><img src="https://img.shields.io/badge/HTB%20ACADEMY-Level%2034-84cc16?style=flat-square&labelColor=050505" alt="HTB Academy level 34" /></a>
-  <img src="https://img.shields.io/badge/METASPLOIT-60%25-84cc16?style=flat-square&labelColor=050505" alt="Metasploit module progress: 60 percent" />
-  <img src="https://img.shields.io/badge/COMPLETED%20MODULES-20-84cc16?style=flat-square&labelColor=050505" alt="20 completed modules shown in dashboard" />
+  <img src="https://img.shields.io/badge/COMPLETED%20MODULES-25-84cc16?style=flat-square&labelColor=050505" alt="25 completed modules" />
+  <img src="https://img.shields.io/badge/COMPLETED%20SKILL%20PATHS-1-84cc16?style=flat-square&labelColor=050505" alt="1 completed skill path" />
+  <img src="https://img.shields.io/badge/WINDOWS%20COMMAND%20LINE-21.74%25-84cc16?style=flat-square&labelColor=050505" alt="Windows command line progress 21.74 percent" />
 </p>
 
-- **Academy username:** `xsystem32x`
-- **Academy level:** 34 *(from my dashboard screenshot)*
-- **Current module:** [Using the Metasploit Framework](https://academy.hackthebox.com/) — **60% complete**
-- **Completed modules:** 20 shown as completed in my current module list
-- **Learning areas:** Linux and Windows fundamentals, networking, web requests, SQL injection, file inclusion, file transfers, and introductory penetration testing
-- **Next focus:** Finish the Metasploit Framework module, including Sessions & Jobs and Meterpreter
+- **25 completed modules** (including Using the Metasploit Framework, Linux and Windows x86 buffer overflows, SQL injection fundamentals and Active Directory fundamentals).
+- **Active module:** Introduction to Windows Command Line — 21.74%.
+- **Completed skill path:** Cracking into Hack the Box.
+- **Information Security Foundations:** 90.7%.
+- **Certification preparation:** CJCA prerequisite 67.9%, CPTS prerequisite 18%, CWES prerequisite 22.9%, CDSA prerequisite 15.6%. No earned HTB certification was shown.
 
-This section reflects my learning progress, not a professional certification or a claim of expertise. Progress may change as I complete more modules. I practise offensive security only in authorised training labs and systems where I have permission.
+[Full Academy learning record](Career_Portfolio/Documents/htb-learning-record.md) · [Paths and certification preparation](Career_Portfolio/Documents/htb-paths-and-certifications.md) · [Public GhostMind dashboard](https://xlennysup13x.github.io/xLennysup13x/)
+
+These are dated study checkpoints, not professional certification claims. I practise offensive security only in authorised training labs and systems where I have permission.
 
 ## Explore the repository
 
@@ -82,7 +83,7 @@ These are current learning areas, not a claim of professional-level expertise or
 ## Current priorities
 
 1. Finish and test one small Python project from start to finish.
-2. Complete the Metasploit Framework Academy module and document key takeaways.
+2. Finish Information Security Foundations and continue Windows Command Line; document independent takeaways from completed Academy modules.
 3. Improve project READMEs with clear instructions and examples.
 4. Review the GhostPepe website, including links, claims, accessibility, and mobile layout.
 5. Add source files, screenshots, and tests as projects become ready.
