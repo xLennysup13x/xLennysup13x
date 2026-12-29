@@ -6,7 +6,8 @@ A public documentation collection for cybersecurity study, authorised lab report
 
 | Document | Description |
 |---|---|
-| [HTB Academy learning record](htb-learning-record.md) | Previously reported completed modules, checkpoints and next steps |
+| [HTB Academy learning record](htb-learning-record.md) | 25 reported completed modules, current checkpoint and next steps |
+| [HTB paths and certification preparation](htb-paths-and-certifications.md) | Dated path progress, completed skill path and exam prerequisites — not earned certifications |
 | [Windows x86 memory-safety study](windows-x86-buffer-overflow-study.md) | Memory-safety concepts, debugging principles and mitigations |
 | [Windows command-line study](windows-command-line-study.md) | System navigation and command-line fundamentals |
 | [Authorised lab report template](authorised-lab-report-template.md) | Reusable documentation and public-release checklist |
